@@ -3,6 +3,7 @@
 // Usage: node scripts/disc-layout.mjs
 import { readFileSync, writeFileSync } from "node:fs";
 
+// Counts follow the TVMaze numbering (S7 "Lost City" as two parts); migration 0004 merges it into one.
 const LAYOUT = {
   1: [3, 5, 5, 5, 3],
   2: [4, 5, 5, 4, 4],

@@ -8,7 +8,7 @@ A small Cloudflare Worker with a D1 (SQLite) database for tracking which SG-1 ep
 npm install
 npx wrangler login
 npx wrangler d1 create stargate-tracker   # copy the database_id into wrangler.jsonc
-npm run deploy                            # applies migrations (schema + 213 episodes) and deploys
+npm run deploy                            # applies migrations (schema, 212 episodes, disc layout) and deploys
 ```
 
 Optional password (browser prompt, any username):
